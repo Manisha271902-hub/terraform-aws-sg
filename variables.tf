@@ -14,6 +14,7 @@ variable "sg_name"{
 
 variable "sg_tags"{
   type=map
+  default = {}
 }
 
 variable "sg_description" {
@@ -22,5 +23,4 @@ variable "sg_description" {
 
 variable "vpc_id" {
   type = string
-  default = data.aws_ssm_parameter.vpc_id
 }
